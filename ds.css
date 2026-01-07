@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f4f4f4;
+  color: #333;
+}
+
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: #1b1818;
+  color: #fff;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+ 
+}
+.logo h1{
+  width: 50px;
+  height: 50px;
+  font-size:30px ;
+ 
+  font-weight: 700;
+  background-color: #ff9800;
+  border: 2px solid rgba(255, 255, 255, 0.808);
+  border-radius: 50%;
+  text-align: center;
+  cursor: pointer;
+}
+
+
+.logo img {
+  width: 40px;
+}
+
+.menu-btn {
+  font-size: 28px;
+  cursor: pointer;
+  display: none;
+   transition: all ease-in 0.5s;
+}
+
+#navLinks {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  
+    
+  
+}
+
+#navLinks a {
+  color: #fff;
+  text-decoration: none;
+    
+}
+ 
+
+/* HERO */
+.hero {
+  margin-top: 70px;
+  height: 520px;
+  background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("3d-render-contemporary-living-space.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+}
+
+.hero-content {
+  padding: 20px;
+}
+
+.small-title {
+  font-size: 20px;
+  color: #ff9800;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin: 15px 0;
+  transition: opacity 0.5s ease;
+}
+
+.hero p {
+  opacity: 0.9;
+}
+
+.hero-btns {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 10px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.call {
+  background: #ff9800;
+  color: #fff;
+}
+
+.whatsapp {
+  background: #25d366;
+  color: #fff;
+}
+
+.location {
+  background: #1f2933;
+  color: #fff;
+}
+
+/* SECTION */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.section.light {
+  background: #fff;
+}
+
+/* GALLERY */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 25px;
+ 
+}
+
+.gallery img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* MAP */
+.map iframe {
+  width: 100%;
+  height: 250px;
+  border: 0;
+  margin-top: 20px;
+}
+
+/* FLOATING WHATSAPP */
+.float-whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25d366;
+  color: #fff;
+  padding: 12px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .menu-btn {
+    display: block;
+  }
+
+  #navLinks {
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    background: #1f2933;
+    flex-direction: column;
+    width: 180px;
+    display: none;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  #navLinks.show {
+    display: flex;
+  }
+
+  .hero {
+    height: 360px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+}
